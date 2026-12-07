@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: maridos- <maridos-@student.42sp.org.br>    +#+  +:+       +#+         #
+#    By: maridos- <maridos-@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/15 15:56:40 by maridos-          #+#    #+#              #
-#    Updated: 2026/12/06 02:10:39 by maridos-         ###   ########.fr        #
+#    Updated: 2026/12/06 23:04:46 by maridos-         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -23,11 +23,12 @@ SRC_MAIN 		= main.c
 SRC_PARSER 		= parser/validate_argv.c 
 
 SRC_ERROR 		= error/error.c
-#SRC_STACK 		= $(DIR_STACK)stack_add.c \
+SRC_DICT_IN 	= dict_in/buffer_fill.c \
+				  dict_in/lecture.c
 
 				  
 # Junção de todos os arquivos fonte
-SRCS = $(SRC_MAIN) $(SRC_PARSER) $(SRC_ERROR) 
+SRCS = $(SRC_MAIN) $(SRC_PARSER) $(SRC_ERROR) $(SRC_DICT_IN)
 OBJS := $(SRCS:.c=.o)
 
 all: $(NAME)
